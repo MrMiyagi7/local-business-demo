@@ -1,0 +1,255 @@
+.hero {
+  padding: 3rem 0 2rem;
+  background: #f3f4f6;
+}
+
+.title {
+  font-size: clamp(2rem, 3vw, 2.6rem);
+  line-height: 1.1;
+  margin-bottom: 0.75rem;
+}
+
+.subtitle {
+  color: var(--text-muted);
+  max-width: 60ch;
+  font-size: 1.05rem;
+}
+
+.heroMeta {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-top: 1.25rem;
+  color: var(--text-main);
+  font-weight: 700;
+}
+
+.section {
+  padding: 2.5rem 0;
+}
+
+.grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: calc(var(--radius) + 6px);
+  padding: 1.25rem;
+}
+
+.heading {
+  margin-bottom: 0.75rem;
+  font-size: 1.25rem;
+}
+
+.text {
+  color: var(--text-main);
+  margin-bottom: 0.85rem;
+}
+
+.list {
+  margin: 0;
+  padding-left: 1.1rem;
+  display: grid;
+  gap: 0.6rem;
+  color: var(--text-main);
+}
+
+.stats {
+  padding: 2rem 0;
+  background: white;
+  border-top: 1px solid #e5e7eb;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.statsGrid {
+  display: grid;
+  gap: 1rem;
+}
+
+.statCard {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: calc(var(--radius) + 6px);
+  padding: 1.25rem;
+  text-align: center;
+}
+
+.statNumber {
+  font-size: 2rem;
+  font-weight: 900;
+  color: var(--primary);
+  margin-bottom: 0.25rem;
+}
+
+.statLabel {
+  color: var(--text-muted);
+  font-weight: 700;
+}
+
+.ctaStrip {
+  padding: 2rem 0;
+  background: white;
+}
+
+.ctaInner {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ctaTitle {
+  font-size: 1.2rem;
+  margin-bottom: 0.25rem;
+}
+
+.ctaText {
+  color: var(--text-muted);
+  max-width: 60ch;
+}
+
+.ctaButton {
+  background: var(--primary);
+  color: white;
+  text-decoration: none;
+  padding: 0.85rem 1.2rem;
+  border-radius: var(--radius);
+  font-weight: 900;
+}
+
+@media (min-width: 900px) {
+  .grid {
+    grid-template-columns: 1.2fr 0.8fr;
+  }
+
+  .statsGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+/* Reusable muted text */
+.muted {
+  color: var(--text-muted);
+  max-width: 65ch;
+}
+
+/* Team/Photo Section */
+.teamSection {
+  padding: 2.5rem 0;
+  background: white;
+}
+
+.teamHeader {
+  margin-bottom: 1rem;
+}
+
+.teamGrid {
+  display: grid;
+  gap: 1rem;
+}
+
+.gallery {
+  display: grid;
+  gap: 0.75rem;
+}
+.galleryImg {
+  width: 100%;
+  min-height: 160px;
+  object-fit: cover;
+  border-radius: calc(var(--radius) + 8px);
+  display: block;
+  border: 1px solid #e5e7eb;
+  background: #f3f4f6;
+}
+
+/* .galleryItem {
+  background: #f9fafb;
+  border: 1px dashed #cbd5e1;
+  border-radius: calc(var(--radius) + 8px);
+  min-height: 160px;
+  display: grid;
+  place-items: center;
+  color: var(--text-muted);
+} */
+
+/* Make the first image slightly larger on bigger screens (nice visual hierarchy) */
+@media (min-width: 900px) {
+  .gallery {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .galleryItem:first-child {
+    grid-column: span 2;
+    min-height: 260px;
+  }
+
+  .galleryItem:nth-child(2),
+  .galleryItem:nth-child(3) {
+    min-height: 260px;
+  }
+}
+
+.teamCard {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: calc(var(--radius) + 6px);
+  padding: 1.25rem;
+}
+
+.teamTitle {
+  margin-bottom: 0.75rem;
+  font-size: 1.15rem;
+}
+
+.teamList {
+  margin: 0 0 1rem 1.1rem;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.teamCta {
+  color: var(--primary);
+  font-weight: 900;
+  text-decoration: none;
+}
+
+.teamCta:hover {
+  text-decoration: underline;
+}
+
+/* Video Section */
+.videoSection {
+  padding: 2.5rem 0 3rem;
+  background: #f9fafb;
+}
+
+.videoHeader {
+  margin-bottom: 1rem;
+}
+
+.videoWrap {
+  width: 100%;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: calc(var(--radius) + 8px);
+  overflow: hidden;
+}
+
+.iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  display: block;
+  border: 0;
+}
+
+/* Desktop layout */
+@media (min-width: 900px) {
+  .teamGrid {
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: start;
+  }
+}

@@ -1,0 +1,233 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  text-decoration: none;
+  color: var(--text-main);
+  font-weight: 800;
+}
+
+.logoMark {
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  border-radius: 999px;
+  background: var(--primary);
+  color: white;
+  font-size: 0.9rem;
+}
+
+.brandText {
+  letter-spacing: -0.02em;
+}
+
+.navDesktop {
+  display: none;
+  gap: 1rem;
+}
+
+.navLink {
+  text-decoration: none;
+  color: var(--text-main);
+  font-weight: 600;
+  padding: 0.35rem 0.5rem;
+  border-radius: var(--radius);
+}
+
+.navLink:hover {
+  background: #f3f4f6;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.themeBtn {
+  display: none;
+  border: 1px solid #e5e7eb;
+  background: white;
+  color: var(--text-main);
+  padding: 0.55rem 0.8rem;
+  border-radius: var(--radius);
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.ctaBtn {
+  display: none;
+  background: var(--primary);
+  color: white;
+  text-decoration: none;
+  padding: 0.6rem 0.9rem;
+  border-radius: var(--radius);
+  font-weight: 800;
+}
+
+/* Mobile menu button */
+.menuBtn {
+  border: 1px solid #e5e7eb;
+  background: white;
+  border-radius: var(--radius);
+  padding: 0.55rem 0.7rem;
+  cursor: pointer;
+}
+
+.menuIcon {
+  width: 18px;
+  height: 2px;
+  background: var(--text-main);
+  display: block;
+  position: relative;
+}
+
+.menuIcon::before,
+.menuIcon::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  width: 18px;
+  height: 2px;
+  background: var(--text-main);
+}
+
+.menuIcon::before {
+  top: -6px;
+}
+
+.menuIcon::after {
+  top: 6px;
+}
+
+/* Mobile dropdown */
+.mobileMenu {
+  display: none;
+  border-bottom: 1px solid #e5e7eb;
+  background: white;
+}
+
+.open {
+  display: block;
+}
+
+.mobileInner {
+  padding-bottom: 0.75rem;
+}
+
+.mobileLink {
+  display: block;
+  padding: 0.85rem 0;
+  text-decoration: none;
+  color: var(--text-main);
+  font-weight: 700;
+}
+
+.mobileDivider {
+  height: 1px;
+  background: #e5e7eb;
+  margin: 0.5rem 0 0.75rem;
+}
+
+.mobilePrimary {
+  display: inline-block;
+  background: var(--primary);
+  color: white;
+  text-decoration: none;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius);
+  font-weight: 800;
+}
+
+/* Desktop */
+@media (min-width: 900px) {
+  .navDesktop {
+    display: flex;
+  }
+
+  .themeBtn,
+  .ctaBtn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .menuBtn {
+    display: none;
+  }
+
+  .mobileMenu {
+    display: none !important;
+  }
+}
+
+/* Make sure actions can position the dropdown + sits above backdrop */
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  position: relative;
+  z-index: 60;
+}
+
+/* Dropdown anchored to the header (under burger) */
+.mobileMenu {
+  display: none;
+  position: absolute;
+  top: calc(100% + 0.6rem);
+  right: 0;
+  width: min(320px, 90vw);
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: calc(var(--radius) + 8px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.12);
+  overflow: hidden;
+}
+
+.open {
+  display: block;
+}
+
+.mobileInner {
+  padding: 0.75rem;
+}
+
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.25);
+  z-index: 55;
+}
+
+/* Optional: animate burger into an X */
+.menuIconOpen {
+  background: transparent;
+}
+
+.menuIconOpen::before {
+  top: 0;
+  transform: rotate(45deg);
+}
+
+.menuIconOpen::after {
+  top: 0;
+  transform: rotate(-45deg);
+}

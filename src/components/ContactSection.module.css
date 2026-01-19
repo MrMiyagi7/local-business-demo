@@ -1,0 +1,194 @@
+.section {
+  padding: 3rem 0;
+  background: #ffffff;
+  border-top: 1px solid #e5e7eb;
+}
+
+.header {
+  margin-bottom: 1.25rem;
+}
+
+.title {
+  font-size: 1.6rem;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  color: var(--text-muted);
+  max-width: 70ch;
+}
+
+.grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.primaryCard,
+.secondaryCard {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: calc(var(--radius) + 8px);
+  padding: 1.25rem;
+}
+
+.primaryCard {
+  border-left: 6px solid var(--primary);
+}
+
+.cardTitle {
+  font-size: 1.15rem;
+  margin-bottom: 0.5rem;
+}
+
+.cardText {
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+}
+
+.whatsappBtn {
+  display: inline-block;
+  background: var(--primary);
+  color: white;
+  text-decoration: none;
+  padding: 0.95rem 1.2rem;
+  border-radius: var(--radius);
+  font-weight: 900;
+}
+
+.quickInfo {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid #e5e7eb;
+}
+
+.infoItem {
+  display: grid;
+  gap: 0.15rem;
+}
+
+.infoLabel {
+  color: var(--text-muted);
+  font-weight: 800;
+  font-size: 0.95rem;
+}
+
+.infoValue {
+  font-weight: 900;
+}
+
+.contactList {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+}
+
+.contactLink {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+  color: var(--text-main);
+  border: 1px solid #e5e7eb;
+  border-radius: calc(var(--radius) + 6px);
+  padding: 0.85rem;
+  background: #f9fafb;
+}
+
+.contactLink:hover {
+  background: #f3f4f6;
+}
+
+.icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  background: white;
+  border: 1px solid #e5e7eb;
+  font-size: 1.05rem;
+}
+
+.contactTop {
+  display: block;
+  font-weight: 900;
+}
+
+.contactBottom {
+  display: block;
+  color: var(--text-muted);
+  margin-top: 0.15rem;
+  font-size: 0.95rem;
+}
+
+.tipBox {
+  margin-top: 1rem;
+  border: 1px dashed #cbd5e1;
+  border-radius: calc(var(--radius) + 8px);
+  padding: 1rem;
+  background: #ffffff;
+}
+
+.tipTitle {
+  font-weight: 900;
+  margin-bottom: 0.5rem;
+}
+
+.tips {
+  margin: 0;
+  padding-left: 1.1rem;
+  display: grid;
+  gap: 0.4rem;
+  color: var(--text-main);
+}
+
+@media (min-width: 900px) {
+  .grid {
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: start;
+  }
+}
+
+/* WhatsApp checklist dropdown */
+.checklist {
+  margin-top: 1rem;
+  border: 1px solid #e5e7eb;
+  border-radius: calc(var(--radius) + 6px);
+  padding: 0.75rem 0.85rem;
+  background: #f9fafb;
+}
+
+.checklistSummary {
+  cursor: pointer;
+  font-weight: 900;
+  color: var(--text-main);
+  list-style: none;
+}
+
+.checklistSummary::-webkit-details-marker {
+  display: none;
+}
+
+.checklistSummary::after {
+  content: " ▾";
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.checklist[open] .checklistSummary::after {
+  content: " ▴";
+}
+
+.checklistItems {
+  margin: 0.75rem 0 0.5rem 1.1rem;
+  display: grid;
+  gap: 0.4rem;
+  color: var(--text-main);
+}
+
+.checklistNote {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}

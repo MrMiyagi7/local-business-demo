@@ -1,0 +1,22 @@
+:root {
+  /* Professional Theme (default) */
+  --primary: #1f3a8a;
+  --secondary: #111827;
+  --accent: #2563eb;
+
+  --text-main: #111827;
+  --text-muted: #6b7280;
+
+  --radius: 4px;
+  --padding: 1rem;
+  --max-width: 1200px;
+  --font-main: "Inter", system-ui, sans-serif;
+}
+
+[data-theme="friendly"] {
+  --primary: #22c55e;
+  --secondary: #064e3b;
+  --accent: #16a34a;
+
+  --radius: 12px;
+}
