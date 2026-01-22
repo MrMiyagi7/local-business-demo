@@ -33,7 +33,7 @@ export default function Footer() {
           <h5 className={styles.heading}>Contact</h5>
           <ul className={styles.list}>
             <li>
-              <a href="tel:+27000000000">+27 00 000 0000</a>
+              <a href="tel:+27670603429">+27 67 060 3429</a>
             </li>
             <li>
               <a href="mailto:hello@business.co.za">hello@business.co.za</a>

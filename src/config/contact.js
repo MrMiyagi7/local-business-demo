@@ -1,7 +1,7 @@
 export const CONTACT = {
   countryCode: "27",
-  phoneDisplay: "0782819936",
-  email: "hello@business.co.za",
+  phoneDisplay: "0670603429",
+  email: "freitas.miguel.miguel@gmail.com",
   businessHours: "Mon–Fri, 08:00–17:00",
   serviceArea: "Your City + Surrounding Areas",
 };
